@@ -1,0 +1,125 @@
+.offers-section {
+  max-width: 1400px;
+  margin: auto;
+  padding: 55px 5% 80px;
+}
+
+.offers-header {
+  margin-bottom: 30px;
+}
+
+.offers-header p {
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.offers-header h2 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.offer-card {
+  position: relative;
+  padding: 28px;
+  border-radius: 15px;
+  overflow: hidden;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+}
+
+.offer-red {
+  background: linear-gradient(135deg, #dc2626, #881337);
+}
+
+.offer-blue {
+  background: linear-gradient(135deg, #2563eb, #312e81);
+}
+
+.offer-purple {
+  background: linear-gradient(135deg, #9333ea, #581c87);
+}
+
+.offer-icon {
+  font-size: 35px;
+  margin-bottom: 22px;
+}
+
+.offer-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.offer-card p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 45px;
+  margin-bottom: 22px;
+}
+
+.offer-code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px dashed rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+}
+
+.offer-code span {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.offer-code button {
+  padding: 9px 12px;
+  background: #ffffff;
+  color: #171717;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.offer-code button:hover {
+  background: #eeeeee;
+  transform: scale(1.04);
+}
+
+@media (max-width: 900px) {
+  .offers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-header h2 {
+    font-size: 24px;
+  }
+}

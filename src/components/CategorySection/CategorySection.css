@@ -1,0 +1,102 @@
+.category-section {
+  max-width: 1400px;
+  margin: auto;
+  padding: 55px 5%;
+}
+
+.category-header {
+  margin-bottom: 30px;
+}
+
+.category-header p {
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.category-header h2 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.category-card {
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 23px;
+  border-radius: 13px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-7px);
+  filter: brightness(1.15);
+}
+
+.category-icon {
+  font-size: 35px;
+}
+
+.category-card h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.category-action {
+  background: linear-gradient(135deg, #dc2626, #f97316);
+}
+
+.category-comedy {
+  background: linear-gradient(135deg, #ca8a04, #f97316);
+}
+
+.category-drama {
+  background: linear-gradient(135deg, #7e22ce, #db2777);
+}
+
+.category-horror {
+  background: linear-gradient(135deg, #374151, #111827);
+}
+
+.category-romance {
+  background: linear-gradient(135deg, #db2777, #e11d48);
+}
+
+.category-sci-fi {
+  background: linear-gradient(135deg, #2563eb, #0891b2);
+}
+
+@media (max-width: 1000px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-card {
+    min-height: 115px;
+    padding: 17px;
+  }
+
+  .category-header h2 {
+    font-size: 24px;
+  }
+}

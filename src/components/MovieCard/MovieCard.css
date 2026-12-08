@@ -1,0 +1,169 @@
+.movie-card {
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+  border-color: #e50914;
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.12);
+}
+
+.movie-poster-wrapper {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+}
+
+.movie-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.movie-card:hover .movie-poster {
+  transform: scale(1.08);
+}
+
+.movie-status {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.now-showing {
+  background: #168b4b;
+}
+
+.coming-soon {
+  background: #2563eb;
+}
+
+.movie-rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 9px;
+  color: #ffc107;
+  background: rgba(0, 0, 0, 0.85);
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.movie-hover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.movie-card:hover .movie-hover {
+  opacity: 1;
+}
+
+.movie-hover a {
+  padding: 12px 20px;
+  color: #ffffff;
+  background: #e50914;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.movie-card-content {
+  padding: 16px;
+}
+
+.movie-card-content h3 {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-genre {
+  color: #999999;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.movie-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #aaaaaa;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.movie-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.movie-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding-top: 13px;
+  border-top: 1px solid #333333;
+  color: #888888;
+  font-size: 11px;
+}
+
+.movie-card-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ef4444;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.movie-card-bottom a:hover {
+  color: #ff7777;
+}
+
+@media (max-width: 480px) {
+  .movie-card-content {
+    padding: 11px;
+  }
+
+  .movie-card-content h3 {
+    font-size: 13px;
+  }
+
+  .movie-meta {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .movie-status {
+    font-size: 9px;
+    padding: 6px;
+  }
+}
